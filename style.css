@@ -1,0 +1,66 @@
+*{
+    margin:0;
+    padding:0;
+    list-style-type:none ;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+    margin:0 auto;
+    display: grid;
+    place-content: center;
+    min-height:100vh;
+    font-family: 'Inter',sans-serif;
+    background-color: hsl(0, 0%, 8%);
+}
+
+.card{
+    background-color: hsl(0, 0%, 12%);
+    color: hsl(0, 0%, 100%);
+    text-align: center;
+    padding:2rem;
+    border-radius: .75rem;
+    max-width: 400px;
+}
+
+.card img{
+    border-radius: 50%;
+    width:75px;
+    margin-bottom: 1.1rem;
+}
+
+.card h1{
+    font-size: 1.2rem;
+    
+}
+
+.card h2{
+    font-size: .75rem;
+    color: hsl(75, 94%, 57%);
+    margin: .5rem 0 1.5rem 0;
+    font-weight: 700;
+}
+
+
+.card ul{
+    margin-top: 1.75rem;
+}
+.card ul li:not(:last-child){
+    margin-bottom: 1rem;
+}
+
+.card ul li a{
+    display: block;
+    padding: 1rem;
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    border-radius: .5rem;
+    font-weight: 600;
+}
+
+.card ul li a:hover{
+    background-color: hsl(75, 94%, 57%);
+    color:hsl(0, 0%, 8%);
+
+}
